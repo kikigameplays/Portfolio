@@ -224,15 +224,16 @@ p {
     .about__title {
         top: calc(2.7rem + 12.1vw + 0.35rem);
         width: 90%;
-        font-size: clamp(2.4rem, 11vw, 3.25rem);
+        font-size: clamp(2rem, 11vw, 3.25rem);
+        white-space: nowrap;
     }
 
     .about__title span {
-        display: block;
+        display: inline;
     }
 
     .about__details {
-        top: 25%;
+        top: calc(5.05rem + 12.1vw + min(11vw, 3.25rem));
         right: 8%;
         left: 8%;
         grid-template-columns: 1fr;
@@ -472,12 +473,13 @@ p {
         left: auto;
         width: 90%;
         margin: 0.35rem auto 0;
-        font-size: clamp(2.4rem, 11vw, 3.25rem);
+        font-size: clamp(2rem, 11vw, 3.25rem);
+        white-space: nowrap;
         transform: none;
     }
 
     .home__title span {
-        display: block;
+        display: inline;
     }
 
     .home__about {
