@@ -22,6 +22,11 @@ body {
     font-family: "Alte Haas Grotesk", Arial, Helvetica, sans-serif;
 }
 
+p {
+    display: inline-block;
+    max-width: 100%;
+}
+
 ::selection {
     color: #E9E5D9;
     background: #34261D;
@@ -140,6 +145,8 @@ body {
 
 .about__location {
     grid-area: location;
+    width: fit-content;
+    justify-self: end;
     margin: 0;
     text-align: right;
 }
@@ -153,6 +160,8 @@ body {
 
 .about__stack {
     grid-area: stack;
+    width: fit-content;
+    justify-self: end;
     margin: 0;
     text-align: right;
 }
@@ -235,11 +244,13 @@ body {
     }
 
     .about__location {
+        justify-self: center;
         text-align: center;
     }
 
     .about__stack {
         max-width: min(100%, 250px);
+        justify-self: center;
         margin-top: 0.15rem;
         text-align: center;
     }
@@ -533,9 +544,9 @@ body {
 }
 
 .project-page__home:hover,
-.mpqr__links a:hover,
 .project-page__footer a:hover,
-.webdev__arrow:hover {
+.webdev__arrow:hover,
+.webdev__visit:hover {
     opacity: 0.72;
 }
 
@@ -599,12 +610,6 @@ body {
     line-height: 1.2;
 }
 
-.mpqr__links {
-    margin-top: 3.1vw;
-    font-size: 0.8em;
-}
-
-.mpqr__links a,
 .project-page__footer a {
     color: inherit;
     text-decoration: none;
@@ -786,6 +791,23 @@ body {
     outline-offset: 3px;
 }
 
+.webdev__visit {
+    display: block;
+    width: max-content;
+    max-width: 100%;
+    margin: 1.25rem auto 0;
+    color: inherit;
+    font-size: 0.8em;
+    text-align: center;
+    text-decoration: none;
+    transition: opacity 150ms ease;
+}
+
+.webdev__visit:focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 3px;
+}
+
 .project-page__status {
     position: absolute;
     width: 1px;
@@ -871,11 +893,6 @@ body {
         line-height: 1.35;
     }
 
-    .mpqr__links {
-        margin-top: 1.5rem;
-        font-size: 0.75rem;
-    }
-
     .mpqr__lightbox-arrow svg {
         width: 1.2rem;
     }
@@ -911,10 +928,17 @@ body {
     }
 
     .webdev__gallery iframe {
-        aspect-ratio: 4 / 3;
+        width: min(100%, 22rem);
+        aspect-ratio: 9 / 19.5;
+        justify-self: center;
     }
 
     .webdev__arrow svg {
         width: 1.15rem;
+    }
+
+    .webdev__visit {
+        margin-top: 1rem;
+        font-size: 0.875rem;
     }
 }
