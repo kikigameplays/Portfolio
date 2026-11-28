@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#E9E5D9">
+    <link rel="icon" type="image/png" sizes="232x232" href="../assets/favicon.png">
+    <title>web development—fm portfolio</title>
+    <link rel="stylesheet" href="../styles/styles.css">
+    <script src="../scripts/webdev-gallery.js" defer></script>
+</head>
+<body class="project-page project-page--webdev">
+    <main class="project-page__content">
+        <div class="project-page__rule" aria-hidden="true"></div>
+        <header class="project-page__header">
+            <h1 class="project-page__title">web development</h1>
+            <a class="project-page__home" href="../../index.html">back to home page</a>
+            <p class="project-page__subtitle">collection of websites—2026</p>
+        </header>
+
+        <p class="project-page__description">the following gallery is a collection of different websites, with the goal of exploring the versatility of web design, and how it can create fun and engaging experiences, while maintaining brand identity.</p>
+
+        <section class="webdev__gallery" aria-label="Website gallery">
+            <button class="webdev__arrow" type="button" data-webdev-previous aria-controls="webdev-preview" aria-label="Previous website">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M19 12H5M12 19l-7-7 7-7"></path>
+                </svg>
+            </button>
+            <iframe id="webdev-preview" data-webdev-preview src="https://kikigameplays.github.io/T1/" title="Website 1 of 5: Kikinha Gameplays" referrerpolicy="no-referrer" sandbox="allow-forms allow-scripts allow-same-origin allow-popups"></iframe>
+            <button class="webdev__arrow" type="button" data-webdev-next aria-controls="webdev-preview" aria-label="Next website">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M5 12h14m-7-7 7 7-7 7"></path>
+                </svg>
+            </button>
+        </section>
+
+        <p class="project-page__status" data-webdev-status aria-live="polite">Website 1 of 5: Kikinha Gameplays</p>
+
+        <footer class="project-page__footer">
+            <p>built &amp; designed by francisca miranda</p>
+            <a href="mailto:franciscaolivmir@gmail.com">franciscaolivmir@gmail.com</a>
+        </footer>
+    </main>
+</body>
+</html>
