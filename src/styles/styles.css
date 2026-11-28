@@ -196,7 +196,7 @@ p {
     }
 
     .about__frame:not(.about__frame--bottom) {
-        top: 4.5%;
+        top: 2.7rem;
     }
 
     .about__frame {
@@ -222,7 +222,7 @@ p {
     }
 
     .about__title {
-        top: calc(4.5% + 12.1vw + 0.65rem);
+        top: calc(2.7rem + 12.1vw + 0.35rem);
         width: 90%;
         font-size: clamp(2.4rem, 11vw, 3.25rem);
     }
