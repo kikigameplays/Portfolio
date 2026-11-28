@@ -218,10 +218,11 @@ p {
         width: 100%;
         height: max(100svh, clamp(780px, 210vw, 844px));
         padding: 0 8% 2.5rem;
+        -webkit-text-stroke: 0;
     }
 
     .about__title {
-        top: calc(4.5% + min(28.2vw, 113px) + 0.7rem);
+        top: calc(4.5% + 12.1vw + 0.65rem);
         width: 90%;
         font-size: clamp(2.4rem, 11vw, 3.25rem);
     }
@@ -231,7 +232,7 @@ p {
     }
 
     .about__details {
-        top: 35%;
+        top: 25%;
         right: 8%;
         left: 8%;
         grid-template-columns: 1fr;
@@ -245,6 +246,8 @@ p {
         margin: 0;
         font-size: clamp(1.125rem, 5vw, 1.25rem);
         line-height: 1.2;
+        text-shadow: none;
+        -webkit-text-stroke: 0.2px currentColor;
     }
 
     .about__links {
