@@ -1,0 +1,245 @@
+@font-face {
+    font-family: "Alte Haas Grotesk";
+    src: url("../assets/fonts/AlteHaasGroteskRegular.ttf") format("truetype");
+    font-style: normal;
+    font-weight: 400;
+    font-display: swap;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html,
+body {
+    min-width: 320px;
+    min-height: 100%;
+    margin: 0;
+}
+
+body {
+    color: #34261D;
+    font-family: "Alte Haas Grotesk", Arial, Helvetica, sans-serif;
+}
+
+::selection {
+    color: #E9E5D9;
+    background: #34261D;
+    -webkit-text-stroke: 0;
+}
+
+.about {
+    position: relative;
+    display: grid;
+    justify-items: center;
+    align-items: start;
+    min-height: 100vh;
+    min-height: 100svh;
+    overflow: hidden;
+    background: #E9E5D9;
+}
+
+.about__background {
+    position: absolute;
+    z-index: 0;
+    inset: 0;
+    background-image: url("../assets/aboutBG.png");
+    background-position: center;
+    background-size: cover;
+    opacity: 0.55;
+}
+
+.about__frame {
+    position: absolute;
+    z-index: 0;
+    left: 50%;
+    display: block;
+    width: 100%;
+    height: auto;
+    transform: translateX(-50%);
+    pointer-events: none;
+}
+
+.about__frame img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.about__frame:not(.about__frame--bottom) {
+    top: 0.8%;
+}
+
+.about__frame--bottom {
+    width: 97%;
+    top: auto;
+    bottom: 0;
+    transform: translateX(-50%) rotate(180deg);
+}
+
+.about__content {
+    position: relative;
+    z-index: 2;
+    width: 100vw;
+    height: 100svh;
+    text-shadow: 0 0 0.4px currentColor;
+    -webkit-text-stroke: 0.7px currentColor;
+}
+
+.about__title {
+    position: absolute;
+    z-index: 1;
+    top: 29%;
+    left: 50%;
+    width: max-content;
+    max-width: 90%;
+    margin: 0;
+    font-size: max(2.5rem, min(6.62vw, 10.18svh));
+    font-weight: 400;
+    line-height: 1;
+    text-align: center;
+    transform: translateX(-50%);
+    -webkit-text-stroke: 1.5px currentColor;
+}
+
+.about__title span {
+    display: inline;
+}
+
+.about__details {
+    position: absolute;
+    z-index: 1;
+    top: calc(52% - 23px);
+    right: 17.7%;
+    left: 17.7%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-areas:
+        "return location"
+        "links stack";
+    column-gap: min(2vw, 3.08svh);
+    row-gap: max(1.5rem, min(2.4vw, 3.7svh));
+    align-items: end;
+    margin: 0;
+    font-size: max(1rem, min(1.98vw, 3.05svh));
+    font-weight: 400;
+    line-height: 1.2;
+}
+
+.about__return,
+.about__location,
+.about__links,
+.about__stack {
+    color: inherit;
+}
+
+.about__return {
+    grid-area: return;
+    text-decoration: none;
+}
+
+.about__location {
+    grid-area: location;
+    margin: 0;
+    text-align: right;
+}
+
+.about__links {
+    grid-area: links;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.about__stack {
+    grid-area: stack;
+    margin: 0;
+    text-align: right;
+}
+
+.about__links a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.about__links a,
+.about__return,
+.about__cv {
+    transition: opacity 150ms ease;
+}
+
+.about__links a:hover,
+.about__return:hover,
+.about__cv:hover {
+    opacity: 0.72;
+}
+
+.about__cv {
+    cursor: pointer;
+}
+
+@media (max-width: 700px) {
+    .about {
+        overflow: auto;
+    }
+
+    .about__frame {
+        top: 4.5svh;
+        width: min(89vw, 357px);
+    }
+
+    .about__frame--bottom {
+        top: auto;
+        bottom: 3svh;
+        width: min(89vw, 357px);
+    }
+
+    .about__content {
+        width: 100%;
+        height: auto;
+        min-height: 100svh;
+        padding: 0 8% 2.5rem;
+    }
+
+    .about__title {
+        top: calc(4.5svh + min(28.2vw, 113px) + 0.7rem);
+        width: 90%;
+        font-size: clamp(2.4rem, 10vw, 2.5rem);
+    }
+
+    .about__title span {
+        display: block;
+    }
+
+    .about__details {
+        position: relative;
+        top: auto;
+        right: auto;
+        left: auto;
+        grid-template-columns: 1fr;
+        grid-template-areas:
+            "return"
+            "location"
+            "links"
+            "stack";
+        justify-items: center;
+        row-gap: 2rem;
+        margin: 35svh 0 0;
+        font-size: clamp(1.125rem, 5vw, 1.25rem);
+        line-height: 1.2;
+    }
+
+    .about__links {
+        text-align: center;
+    }
+
+    .about__location {
+        text-align: center;
+    }
+
+    .about__stack {
+        max-width: min(100%, 250px);
+        margin-top: 0.15rem;
+        text-align: center;
+    }
+}
