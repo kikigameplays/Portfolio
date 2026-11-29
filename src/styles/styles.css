@@ -14,6 +14,14 @@
     font-display: swap;
 }
 
+@font-face {
+    font-family: "Compagnon";
+    src: url("../assets/fonts/Compagnon-Bold.otf") format("opentype");
+    font-style: normal;
+    font-weight: 700;
+    font-display: swap;
+}
+
 * {
     box-sizing: border-box;
 }
@@ -102,13 +110,14 @@ p {
 .about__title {
     position: absolute;
     z-index: 1;
-    top: 26%;
+    top: 25%;
     left: 50%;
     width: max-content;
     max-width: 90%;
     margin: 0;
-    font-size: clamp(2.5rem, 7.64vw, 110px);
-    font-weight: 400;
+    font-size: clamp(2.5rem, 7.5vw, 114px);
+    font-family: "Compagnon", "Alte Haas Grotesk", serif;
+    font-weight: 700;
     line-height: 1;
     text-align: center;
     transform: translateX(-50%);
@@ -224,7 +233,7 @@ p {
     .about__title {
         top: calc(2.7rem + 12.1vw + 0.35rem);
         width: 90%;
-        font-size: clamp(2rem, 11vw, 3.25rem);
+        font-size: clamp(1.7rem, 8.5vw, 3.25rem);
         white-space: nowrap;
     }
 
@@ -311,13 +320,14 @@ p {
 .home__title {
     position: absolute;
     z-index: 1;
-    top: 26%;
+    top: 25%;
     left: 50%;
     width: max-content;
     max-width: 90%;
     margin: 0;
-    font-size: clamp(2.5rem, 7.64vw, 110px);
-    font-weight: 400;
+    font-size: clamp(2.5rem, 7.5vw, 114px);
+    font-family: "Compagnon", "Alte Haas Grotesk", serif;
+    font-weight: 700;
     line-height: 1;
     text-align: center;
     text-shadow: 0 0 0.4px currentColor;
@@ -473,7 +483,7 @@ p {
         left: auto;
         width: 90%;
         margin: 0.35rem auto 0;
-        font-size: clamp(2rem, 11vw, 3.25rem);
+        font-size: clamp(1.7rem, 8.5vw, 3.25rem);
         white-space: nowrap;
         transform: none;
     }
